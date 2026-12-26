@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="docs/images/banner.svg" width="860" alt="LocalVoice: press Fn, speak, and the transcript is pasted where you were typing">
+
+<sub>Design render of the recording HUD and auto-paste; the running app can differ in small details.</sub>
+
+</div>
+
 # LocalVoice
 
 LocalVoice is a lightweight, native macOS dictation app. Press **Fn** to start or stop recording, then the app transcribes the saved audio with Deepgram, copies the result, and can optionally send **⌘V** to the focused app.
