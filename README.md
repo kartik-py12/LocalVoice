@@ -2,7 +2,7 @@
 
 LocalVoice is a lightweight, native macOS dictation app. Press **Fn** to start or stop recording, then the app transcribes the saved audio with Deepgram, copies the result, and can optionally send **⌘V** to the focused app.
 
-**Why:** push-to-talk dictation that works in any app, keeps your recordings and transcripts on your own Mac, and handles mixed-language speech. It's a small native app with no third-party dependencies: the Deepgram key lives in the macOS Keychain and history is stored as local files.
+**Why:** push-to-talk dictation that works in any app, stores your recordings and transcript history locally (audio goes to Deepgram only to transcribe it), and handles mixed-language speech. It's a small native app with no third-party dependencies: the Deepgram key lives in the macOS Keychain and history is stored as local files.
 
 **Stack:** Swift, SwiftUI + AppKit, AVFoundation, macOS Keychain (Security framework), Deepgram Nova-3 (multilingual).
 
